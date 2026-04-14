@@ -34,6 +34,13 @@ disabledRules = [ "generic-api-key"]
 # An array of tables that contain information that define instructions
 # on how to detect secrets
 [[rules]]
+id = "aws-secret-key"
+description = "AWS Secret Key"
+regex = '''(?i)(aws_secret_key)\s*=\s*["']?([A-Za-z0-9/+=]{40})["']?'''
+secretGroup = 2
+keywords = ["aws_secret_key"]
+
+[[rules]]
 # Unique identifier for this rule
 id = "awesome-rule-1"
 
